@@ -7,6 +7,19 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-11-28
+
+### Fixed
+
+- 0.2.2 never reached npm: its release run failed at `npm publish` with a 404 because the package had
+  no Trusted Publisher configured on npmjs.com. 0.2.3 ships the same fix as 0.2.2 (no `$schema` key in
+  workflow `agent()` schemas) and is the first version published through Trusted Publishing.
+
+### Changed
+
+- CI: bump `actions/checkout` to 7.0.1, `actions/setup-node` to 7.1.0 and
+  `DavidAnson/markdownlint-cli2-action` to 25.1.0.
+
 ## [0.2.2] - 2026-10-23
 
 ### Fixed
@@ -110,6 +123,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Token cost estimate for the verify stage, shown as a range at the cost gate.
 - `HEALTHSWEEP_LOG.md` evidence log with the real diff and real test output for every applied fix.
 
-[Unreleased]: https://github.com/RohitBind123/claude-healthsweep-/compare/v0.2.2...HEAD
+[Unreleased]: https://github.com/RohitBind123/claude-healthsweep-/compare/v0.2.3...HEAD
+[0.2.3]: https://github.com/RohitBind123/claude-healthsweep-/releases/tag/v0.2.3
 [0.2.2]: https://github.com/RohitBind123/claude-healthsweep-/releases/tag/v0.2.2
 [0.1.0]: https://github.com/RohitBind123/claude-healthsweep-/releases/tag/v0.1.0
